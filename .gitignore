@@ -1,0 +1,73 @@
+# dependencies
+node_modules/
+jspm_packages/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Environment variables (CRITICAL: Never leak your API Keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# testing
+coverage
+*.lcov
+.nyc_output
+
+# next.js
+.next/
+out/
+
+# production
+build/
+build/Release
+
+# misc
+.DS_Store
+*.pem
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Serverless Webpack directories
+.webpack/
+
+# Optional REPL history
+.node_repl_history
+
+# Other specific to node
+lib-cov
+.grunt
+bower_components
+.lock-wscript
