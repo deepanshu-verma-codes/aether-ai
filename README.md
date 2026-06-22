@@ -8,6 +8,7 @@ Aether AI is a full-stack project consisting of a Next.js frontend and a Node.js
 - **Secure Authentication**: Implements robust JWT (JSON Web Token) and refresh token-based user authentication.
 - **Usage Limits**: Enforces a daily limit of 15,000 tokens per user to manage API usage.
 
+
 ## 📁 Project Structure
 
 - `client/`: Next.js 16 and Tailwind CSS 4 based user interface.
